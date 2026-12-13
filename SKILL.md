@@ -1,6 +1,6 @@
 ---
 name: business-concept-analysis
-description: Analyze business concepts from foundational market selection through target-audience definition, positioning, product feasibility, and strategic recommendations. Use when evaluating a new business idea, validating a business concept, identifying an ideal customer profile, defining a value proposition, or preparing a structured business concept strategy report.
+description: Evaluate business ideas, define target customers and positioning, assess product and business feasibility, and produce evidence-based strategy reports.
 ---
 
 # Business Concept Analysis System
