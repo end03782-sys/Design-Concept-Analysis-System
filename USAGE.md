@@ -1,50 +1,47 @@
-# Using the Business Concept Analysis Agent
+# Using Design Concept Analysis
 
-This guide provides reusable prompts for invoking the repository's analysis workflow.
+These prompts are designed for Claude.ai after the Design Concept Analysis skill has been uploaded and enabled.
 
-## Full business concept analysis
+## 1. Full project analysis
 
-> Use the Business Concept Analysis System in this repository. Analyze the following concept from Business Foundation through Target Audience & Positioning and Business & Product Feasibility. Reuse all context I have already provided. Ask only essential clarification questions; otherwise proceed with labelled assumptions. Research current facts where needed, cite sources, and deliver the complete Business Concept & Strategy Report with a strategic recommendation and three prioritized next actions.
->
-> **Business concept:** [Describe the idea]
->
-> **My constraints:** [Geography, budget, skills, time, resources]
->
-> **Current stage:** [Idea / Research / Prototype / Pre-launch / Operating]
->
-> **Main decision I need to make:** [Decision]
+Use the Design Concept Analysis skill to analyze this creative project idea. Follow the six phases where relevant, reuse context already provided, and produce a complete Design Concept & Project Plan. Separate verified information, observations, interpretations, assumptions and unknowns.
 
-## Target audience and positioning only
+**Project idea:** [Describe the idea]
 
-> Apply Phase 01 and Phase 02 of the Business Concept Analysis System. Identify the most promising customer segment, distinguish user and buyer where relevant, map current alternatives, define the ICP, and produce a credible positioning statement. Separate evidence from assumptions. Do not complete a full feasibility report unless needed to answer the positioning question.
+**Purpose:** [Learning / portfolio / client / commercial / academic / personal / experimental]
 
-## Business feasibility only
+**Constraints:** [Time, budget, skills, tools, equipment, access]
 
-> Apply Phase 03 of the Business Concept Analysis System to this concept. Assess the business model, pricing logic, unit economics, go-to-market, MVP, operational requirements, and major risks. Reuse any established customer and positioning decisions. Clearly label missing inputs and avoid presenting hypothetical figures as actual results.
+**Main question:** [What do you need to decide?]
 
-## Validate an existing idea
+## 2. Quick idea screening
 
-> Review this existing business concept and identify its riskiest assumptions. Rank them by importance and uncertainty. Design low-cost validation experiments with target participants, method, success metrics, thresholds, time/cost estimates, and decision rules. Recommend what to test before building or investing further.
+Screen this project idea before I add it to my project bank. Clarify its purpose, primary domain, creative opportunity, initial deliverables, main uncertainty, difficulty and portfolio potential. Keep it concise. Tell me whether it is sufficiently defined to move from Idea to Planned, and what is still missing.
 
-## Review and improve a previous analysis
+## 3. Creative direction exploration
 
-> Reassess the previous Business Concept & Strategy Report using any new evidence below. Preserve conclusions that remain supported, revise only the parts affected by the new evidence, identify changed assumptions, and explain whether the strategic recommendation changes.
->
-> **New evidence or changes:** [Add updates]
+Use the Design Concept Analysis skill to develop 2–3 genuinely different creative directions for this project. For each, explain the central idea, mood, visual / experiential language, reference principles, strengths, trade-offs and risks. Do not copy references or jump to a final style without rationale.
 
-## Quick concept screening
+## 4. Deliverables and execution plan
 
-> Perform a concise first-pass screening using the Business Concept Analysis System. Focus on customer problem, likely initial segment, existing alternatives, value proposition, major feasibility concern, and the single most important validation step. Do not produce the full report yet.
+Turn this concept into a realistic production plan. Define deliverables and specifications, scope boundaries, recommended tools, skill gaps, workflow, milestones, effort range and risks. Respect my budget and available resources. Flag subscription, API, asset or cloud costs.
 
-## Input checklist
+## 5. Portfolio and FYP evaluation
 
-The user does not need to complete every item before analysis can begin. Useful inputs include:
-- Concept and offer
-- Intended customer
-- Customer problem or desired outcome
-- Geography and language
-- Current alternatives
-- Pricing or revenue hypothesis
-- Available skills, tools, budget, and time
-- Current stage
-- The decision the user wants the analysis to support
+Evaluate this completed or planned project for portfolio value and, if relevant, Bachelor FYP potential. Assess concept, originality, craft, process evidence, technical contribution, presentation and evaluation opportunities. Distinguish actual evidence from expected outcomes.
+
+## 6. Review an existing project
+
+Review the project brief or work I provide. Identify what is strong, unclear, inconsistent or missing. Recommend specific improvements to the concept, creative direction, scope, execution or presentation. Do not invent project results or feedback.
+
+## Input guidance
+
+You can start with a rough idea. You do not need to complete every field. Useful details include:
+- What you want to create
+- Why you want to create it
+- Intended audience or context
+- Medium / platform
+- References or inspirations
+- Deliverables you imagine
+- Available time, tools, skills and budget
+- Whether it is for learning, portfolio, client, academic or personal use
