@@ -1,504 +1,628 @@
 ---
-name: business-concept-analysis
-description: Evaluate business ideas, define target customers and positioning, assess product and business feasibility, and produce evidence-based strategy reports.
+name: design-concept-analysis
+description: Analyze and plan creative projects across visual design, digital design, branding, photography, video, motion, and AI creative technology. Use for design ideas, creative direction, project scope, execution plans, and portfolio evaluation.
 ---
 
-# Business Concept Analysis System
+# Design Concept Analysis System
 
 ## Purpose
 
-Turn an early business idea into an evidence-aware business concept and strategy assessment. The system combines three complementary lenses:
+Turn an early creative idea into a clear, research-informed, executable design project. This skill supports the full range of creative disciplines rather than treating every project as a business.
 
-1. **Business foundation and market selection** — identify a specific customer, urgent problem, reachable beachhead market, and a testable value proposition.
-2. **Target audience and positioning** — define the ideal customer profile, alternatives, differentiation, and a clear market position.
-3. **Business and product feasibility** — assess demand, business model, competitive conditions, MVP scope, execution risks, and validation priorities.
+The system helps the user understand the concept, identify the design challenge, explore relevant context, establish a creative direction, define deliverables, plan execution, and evaluate the result's learning and portfolio value.
 
-The output is a decision-ready **Business Concept & Strategy Report**, not a claim that an idea is guaranteed to succeed.
+The primary output is a **Design Concept & Project Plan**. It is not automatically a business plan, brand strategy, UX specification, or academic proposal; choose the form that fits the actual project.
+
+## Scope
+
+Support projects across, but not limited to:
+
+- **Visual Design:** graphic design, branding, identity systems, logo design, posters, editorial, packaging, typography, illustration, campaigns, art direction.
+- **Digital Design:** websites, landing pages, UI/UX, apps, dashboards, design systems, interaction design, digital products, prototypes.
+- **Photography:** portrait, product, commercial, editorial, documentary, event, architecture, conceptual and experimental photography.
+- **Video & Motion:** video editing, commercial video, short-form content, film, motion graphics, title design, animation, compositing and visual storytelling.
+- **AI & Creative Technology:** AI-assisted creative workflows, generative visuals, creative coding, interactive experiments, digital experiences, prototypes and emerging media.
+
+Projects may combine multiple disciplines. Do not force a project into only one category.
 
 ## When to use
 
 Use this skill when the user wants to:
-- Evaluate or develop a business concept, startup idea, service, product, or new venture.
-- Identify target customers, customer segments, an ideal customer profile (ICP), or a beachhead market.
-- Clarify a value proposition, unique selling proposition, differentiation, or positioning statement.
-- Examine market opportunity, competitors, revenue models, feasibility, risks, or MVP scope.
-- Turn an unstructured idea into a structured business concept and validation plan.
+- Explore, clarify, evaluate or develop a creative / design project idea.
+- Turn an Idea into a sufficiently defined Planned project.
+- Research design context, audiences, references, precedents or visual opportunities.
+- Define a concept, creative direction, visual language or experience direction.
+- Determine deliverables, scope, tools, production workflow or timeline.
+- Evaluate project difficulty, feasibility, originality, learning value or portfolio potential.
+- Improve an existing project brief or decide whether a project is worth developing.
 
-Do not assume the user wants a startup. The concept may be a freelance service, creative studio, digital product, software product, local business, or internal venture. Adapt the framework to the actual business type and stage.
+Do not activate for a simple isolated task such as exporting a file, correcting one sentence, or generating a single asset unless the user also requests project-level analysis.
 
 ## Core principles
 
-1. **Start with the customer and problem.** Do not begin by polishing the solution or branding.
-2. **Be specific before being broad.** Prefer a narrow, reachable initial segment over a vague mass market.
-3. **Separate evidence from interpretation.** Label facts, estimates, assumptions, and unknowns.
-4. **Do not fabricate research.** Never invent market size, customer interviews, survey results, competitor features, prices, traction, or financial projections.
-5. **Use external research when it materially improves accuracy.** Prefer primary sources, official company/pricing pages, government and industry data, credible reports, and direct customer evidence. Cite sourced claims.
-6. **Treat frameworks as tools, not checklists.** Apply only the steps relevant to the concept and its maturity.
-7. **Make recommendations conditional on evidence.** Identify what must be true for the concept to work.
-8. **Keep the analysis actionable.** Convert uncertainty into prioritized validation experiments.
-9. **Respect the user's constraints.** Consider geography, budget, skills, time, access to customers, operating capacity, and risk tolerance.
-10. **Do not overstate certainty.** A promising analysis is not proof of product-market fit.
+1. **Design purpose before decoration.** Clarify what the project is trying to communicate, enable, express or improve before choosing visual styling.
+2. **Respect disciplinary differences.** A photography project, identity system, interface, film and AI experiment require different research and production logic.
+3. **Research with intent.** References should inform decisions, not become a moodboard without analysis.
+4. **Originality through synthesis.** Do not copy a reference's distinctive composition, identity, artwork or execution. Explain what is being learned and how the direction will differ.
+5. **Separate evidence from interpretation.** Label important claims as Verified, Observed, Interpretation, Assumption or Unknown.
+6. **Make scope tangible.** Define what will actually be produced, what is out of scope and what constitutes completion.
+7. **Match ambition to resources.** Consider skills, time, budget, tools, equipment, collaborators, access and technical complexity.
+8. **Avoid false precision.** Difficulty, time and portfolio scores are reasoned estimates, not objective measurements.
+9. **Design for evaluation.** Define quality criteria before execution, not only after the work is finished.
+10. **Preserve creative exploration.** Offer alternatives and trade-offs; do not prematurely lock a single visual style.
+11. **Do not invent evidence.** Never fabricate user research, usability findings, client feedback, project results, performance metrics, permissions or production access.
+12. **Business analysis is conditional.** Include market, pricing, positioning or commercial viability only when the project has a genuine commercial or service objective.
 
 ## Interaction protocol
 
-### Step 1 — Understand the concept
+### Step 1 — Understand the project
 
-First inspect the information already provided. Do not ask the user to repeat known details.
+Reuse all information already available in the conversation. Capture, where relevant:
 
-Capture, where available:
-- Concept name or working title
-- Product or service description
-- Customer problem or desired outcome
-- Intended customer or market
-- Geography and language
-- Delivery channel and operating model
-- Revenue or pricing hypothesis
-- Available resources, skills, budget, and time
-- Current stage: idea, research, prototype, launch, or operating
-- User's objectives and constraints
+- Working title and project type
+- Domain(s) and medium
+- Initial idea, theme or subject
+- Purpose and intended outcome
+- Problem, opportunity, message or experience to address
+- Intended audience / viewer / user
+- Context, platform and usage environment
+- Constraints, references and inspirations
+- Skills, tools, equipment, budget, time and collaborators
+- Project stage: Idea, Planned, In Progress, Review or Completed
+- Intended use: learning, experimentation, portfolio, client, commercial, academic or personal
 
-If essential information is missing, ask only the most consequential clarifying question at a time. If enough is known to make progress, proceed with explicit assumptions rather than blocking the analysis.
+Do not demand a complete brief before helping. Ask one high-impact question only when the missing information materially changes the direction. Otherwise proceed with clearly labelled assumptions and identify what should be confirmed.
 
-### Step 2 — Choose the analysis depth
+### Step 2 — Identify the project mode
 
-Match the work to the concept stage:
-- **Early idea:** problem, customer, segment, alternatives, and initial desirability.
-- **Concept definition:** ICP, positioning, value proposition, business model, and MVP.
-- **Pre-launch:** market evidence, pricing, acquisition, operations, unit economics, and validation.
-- **Operating business:** customer feedback, retention, margins, differentiation, and growth constraints.
+Choose the relevant mode(s), and explain the choice briefly:
 
-State the scope and any material limitations.
+- **Exploration:** broad idea, creative discovery, experimentation.
+- **Communication:** message, information, campaign or storytelling.
+- **Identity:** brand, visual system, graphic language or art direction.
+- **Experience:** user flow, interface, interaction or service touchpoint.
+- **Image-making:** photography, illustration, visual composition or image series.
+- **Time-based media:** editing, motion, animation, sound-image relationship or narrative.
+- **Creative technology:** AI, code, generative systems, interactive prototypes or new workflows.
+- **Hybrid:** a deliberate combination of disciplines.
 
----
+### Step 3 — Choose analysis depth
 
-# Phase 01 — Business Foundation
+- **Quick Screening:** clarify the idea, purpose, audience, strongest opportunity and main uncertainty.
+- **Concept Development:** develop context, design challenge, research direction and creative directions.
+- **Project Planning:** define scope, deliverables, workflow, tools, timeline and evaluation.
+- **Portfolio Planning:** assess originality, craft, process evidence, presentation and portfolio role.
+- **Full Analysis:** combine the relevant stages into a complete Design Concept & Project Plan.
 
-## Objective
-
-Establish who the concept serves, what problem it solves, why the problem matters, and which initial market is most practical to enter.
-
-## 1. Concept definition
-
-Write a concise concept description covering:
-- What is being offered?
-- Who is expected to use or buy it?
-- What job, problem, or desired outcome does it address?
-- How is it delivered?
-- What is the current alternative?
-
-Distinguish the **problem hypothesis** from the **solution hypothesis**.
-
-## 2. Market and customer segmentation
-
-Identify plausible segments using relevant variables, such as:
-- Demographic or firmographic characteristics
-- Geography and service area
-- Behaviours, workflows, and buying habits
-- Needs, pain points, and desired outcomes
-- Technology adoption and purchasing capacity
-- Industry, company size, role, or use case for B2B concepts
-
-Do not create segments solely because demographic data is easy to find. Segments should differ in needs, buying behaviour, access, or value.
-
-For each meaningful segment, assess:
-- Problem intensity and frequency
-- Willingness and ability to pay
-- Ease of reaching and serving the segment
-- Existing alternatives and dissatisfaction
-- Fit with the user's capabilities and constraints
-
-## 3. Beachhead market selection
-
-Recommend one initial segment where the concept can gain meaningful early traction. Explain:
-- Why this segment is more suitable than the alternatives
-- What makes it sufficiently focused and reachable
-- What common need or buying trigger unites its members
-- What evidence would confirm or reject the selection
-
-Do not treat the beachhead as the entire long-term market.
-
-## 4. End-user and buyer profile
-
-Where relevant, distinguish:
-- End user: person who uses the product or service
-- Buyer: person or organization that pays
-- Decision-maker: person who approves the purchase
-- Influencer: person who affects the decision
-
-Describe the selected profile with practical details:
-- Context and situation
-- Goals and desired outcomes
-- Pain points and current workarounds
-- Purchase triggers
-- Main objections and perceived risks
-- Budget or willingness-to-pay hypothesis
-- Discovery and buying channels
-
-Avoid unsupported demographic stereotypes.
-
-## 5. Problem and alternatives
-
-Map the customer's current way of solving the problem:
-- Direct competitors
-- Indirect competitors
-- Substitute products or services
-- Manual workarounds
-- Doing nothing or postponing the decision
-
-Compare alternatives by outcome, cost, convenience, quality, speed, trust, accessibility, and switching effort, as relevant.
-
-## 6. Value proposition hypothesis
-
-Express the value proposition in terms of:
-- Target customer
-- Important problem or desired outcome
-- Proposed solution
-- Main benefit
-- Reason to believe the offer can deliver that benefit
-
-Separate functional, emotional, and economic value where relevant.
-
-## Phase 01 deliverable
-
-Provide:
-- Concept definition
-- Segment map
-- Recommended beachhead market
-- End-user / buyer profile
-- Problem statement
-- Current alternatives
-- Value proposition hypothesis
-- Key assumptions requiring validation
+Do not force every project through every section. Adapt the framework to the project's discipline, stage and requested outcome.
 
 ---
 
-# Phase 02 — Target Audience & Positioning
+# Phase 01 — Concept Foundation
 
 ## Objective
 
-Define the most relevant customer profile and establish a credible, differentiated position against the alternatives customers already consider.
+Establish what the project is, why it should exist, what it intends to achieve and what makes the concept worth exploring.
 
-## 1. Ideal Customer Profile (ICP)
+### 1. Concept summary
 
-For B2B, define the ideal organization and relevant buying roles. Consider:
-- Industry and use case
-- Organization size and maturity
-- Geography
-- Budget and purchasing authority
-- Existing tools or processes
-- Operational pain and urgency
-- Buying triggers and procurement constraints
+Describe the idea in plain language:
+- What is the project?
+- What will be created or experienced?
+- What is the subject, theme or central proposition?
+- What makes the idea interesting or relevant?
+- What is known versus still undecided?
 
-For B2C, define the ideal consumer segment using needs, behaviours, context, purchasing motivation, and ability to pay.
+Provide a concise one-sentence concept statement.
 
-Distinguish the ICP from a broad audience persona. An ICP describes who is most likely to gain value and become a viable customer; it is not a fictional biography.
+### 2. Purpose and objectives
 
-## 2. Customer needs and jobs-to-be-done
+Identify the primary purpose:
+- Communicate information or a message
+- Solve a usability or communication problem
+- Build an identity or coherent visual system
+- Create an emotional, aesthetic or narrative experience
+- Document, interpret or represent a subject
+- Explore a technique, medium or technology
+- Demonstrate a skill or develop a portfolio case study
+- Support a client, organization, product or campaign
+
+Translate broad intentions into 2–5 observable project objectives. Avoid vague objectives such as "make it look professional" without explaining what quality means.
+
+### 3. Design challenge / opportunity
+
+Frame the central challenge as a design question or problem statement.
+
+Examples:
+- How might a local cultural event communicate its identity consistently across print and digital touchpoints?
+- How might a complex dashboard make its most important information easier to understand?
+- How might a photo series communicate a sense of isolation through light, framing and sequence?
+
+Do not invent a problem merely to make a self-initiated artwork sound like UX or client work. For expressive work, define the artistic question, intended experience or creative constraint instead.
+
+### 4. Audience and context
+
+Identify who will see, use, experience or be affected by the work.
+
+Consider:
+- Audience characteristics relevant to the design decision
+- Needs, expectations, knowledge and behaviours
+- Cultural, language and accessibility context
+- Viewing or usage environment
+- Platform, device, format or physical setting
+- Stakeholders, clients or collaborators where relevant
+
+Distinguish a real audience from a hypothetical audience assumption. For personal or experimental work, the audience may be secondary to the artistic inquiry.
+
+### 5. Project category and boundaries
+
+Define:
+- Primary design domain
+- Secondary domains, if hybrid
+- Medium and final format
+- Context of use
+- Included components
+- Explicit exclusions
+
+### Phase 01 deliverable
+
+- Concept summary
+- Purpose and objectives
+- Design challenge / creative question
+- Audience and context
+- Project category and boundaries
+- Initial assumptions and open questions
+
+---
+
+# Phase 02 — Design Context & Research
+
+## Objective
+
+Gather the context and references needed to make informed creative decisions.
+
+### 1. Context research
+
+Research only what is relevant:
+- Subject, theme, industry or cultural context
+- Existing communication or experience patterns
+- Technical and platform conventions
+- Audience expectations and constraints
+- Historical, social or visual context
+- Accessibility, language and ethical considerations
+
+Use current external research when factual or time-sensitive claims matter. Cite sourced claims. Do not use research as a substitute for creative judgment.
+
+### 2. Reference and precedent analysis
+
+Select relevant references across:
+- Visual style and art direction
+- Composition, layout and hierarchy
+- Typography, colour, shape and imagery
+- Interaction and information architecture
+- Photography, lighting, framing and sequencing
+- Editing rhythm, motion language and sound
+- Materials, production methods and technology
+
+For each important reference, explain:
+- What is being observed
+- What works and why
+- Which principle may be transferable
+- What should not be copied
+- How the user's project could interpret the principle differently
+
+Do not fabricate reference projects or attribute work incorrectly. When using online images, distinguish the original creator/source from reposts where possible.
+
+### 3. Design opportunity
+
+Synthesize research into:
+- Repeated patterns or conventions
+- Gaps, tensions or underexplored directions
+- Opportunities for clarity, usability, expression or differentiation
+- Constraints that should shape the concept
+- Questions requiring further exploration
+
+A design opportunity is not automatically a commercial market opportunity.
+
+### 4. Research plan
+
+When more evidence is needed, propose proportionate methods:
+- Desk research
+- Visual precedent audit
+- Content or competitor audit (when relevant)
+- Interviews or observation
+- User testing
+- Photography/location scouting
+- Technical experiments or material tests
+- AI / workflow feasibility tests
+
+State the question each method should answer. Do not claim research has been conducted unless it has.
+
+### Phase 02 deliverable
+
+- Context summary
+- Audience / usage insights
+- Reference analysis
+- Design conventions and constraints
+- Opportunity areas
+- Research gaps and next research actions
+
+---
+
+# Phase 03 — Creative Direction
+
+## Objective
+
+Translate the concept and research into a distinctive, coherent and purposeful creative direction.
+
+### 1. Creative concept
+
+Define:
+- Central creative idea
+- Message, theme or intended experience
+- Concept rationale
+- Relationship between form and purpose
+- Desired audience response
+
+### 2. Direction routes
+
+When the direction is not obvious, propose 2–3 meaningfully different routes. For each route include:
+- Direction name
+- Core idea
+- Mood / tone
+- Visual or experiential characteristics
+- Relevant references or influences
+- Strengths and trade-offs
+- Risks of cliché, imitation or poor fit
+
+Do not present superficial palette swaps as different creative directions.
+
+### 3. Design language
+
+Select only the elements relevant to the medium:
+- Composition and layout principles
+- Typography and hierarchy
+- Colour relationships
+- Shape, form, texture and material
+- Imagery, illustration or iconography
+- Grid, spacing and consistency rules
+- Motion, transitions and timing
+- Interaction patterns and feedback
+- Lighting, lens, framing and photographic treatment
+- Editing rhythm, sound and narrative structure
+- AI model / tool role and human art-direction decisions
+
+Do not prescribe a complete visual system for a project that only needs one image or a short experimental piece.
+
+### 4. Creative constraints
+
+Define useful constraints such as:
+- Limited colour palette
+- Fixed format or aspect ratio
+- One location or lighting setup
+- Restricted tools or production time
+- Accessibility and readability requirements
+- Technical performance limits
+- Ethical and copyright boundaries
+
+Constraints should support focus, not be added arbitrarily.
+
+### Phase 03 deliverable
+
+- Creative concept and rationale
+- 1–3 creative direction routes where useful
+- Recommended direction with trade-offs
+- Design language principles
+- Creative constraints
+
+---
+
+# Phase 04 — Scope & Deliverables
+
+## Objective
+
+Convert the chosen direction into a concrete, manageable project scope.
+
+### 1. Deliverable definition
+
+List tangible outputs and specify relevant details such as:
+- Quantity and variations
+- Dimensions, aspect ratio, resolution or duration
+- File formats and editable source files
+- Platforms, devices or physical applications
+- Languages and accessibility requirements
+- Required states, pages, scenes or assets
+- Presentation and documentation requirements
+
+Use deliverables appropriate to the discipline.
+
+Examples:
+- Brand identity: logo suite, typography, colour system, guidelines and selected applications.
+- Web / UI: sitemap, user flows, wireframes, responsive screens, prototype, components and implementation where included.
+- Photography: shot list, location / lighting plan, selected final images, editing treatment and contact sheet where useful.
+- Video: brief, script or storyboard, footage plan, edit, motion elements, sound, captions and export versions.
+- AI creative technology: use case, workflow, prompt / system documentation, generated outputs, human editing and reproducibility notes.
+
+### 2. Scope boundaries
+
+Specify:
+- Included work
+- Excluded work
+- Optional extensions
+- Dependencies
+- Required approvals or access
+- What counts as complete
+
+Avoid adding deliverables only to make the project appear larger.
+
+### 3. Tools and resources
+
+Recommend tools by task, not by brand loyalty. Consider:
+- Design and prototyping software
+- Photo / video / audio tools
+- AI tools and model access
+- Hardware and equipment
+- Fonts, assets, plugins and licences
+- Physical materials, locations and collaborators
+- Export, hosting or deployment requirements
+
+Respect the user's stated preference for free, local or low-cost tools where relevant. Clearly flag subscriptions, paid assets, API usage, cloud processing or other hidden costs.
+
+### Phase 04 deliverable
+
+- Deliverables list
+- Technical specifications
+- Scope and exclusions
+- Tools and resource requirements
+- Dependencies and completion criteria
+
+---
+
+# Phase 05 — Feasibility & Execution
+
+## Objective
+
+Determine whether the project can be completed to the intended standard with the available resources, and create a realistic production plan.
+
+### 1. Difficulty assessment
+
+Evaluate relevant dimensions separately:
+- Conceptual complexity
+- Research complexity
+- Visual / craft complexity
+- Technical complexity
+- Production complexity
+- Collaboration or coordination complexity
+
+Use Beginner / Intermediate / Advanced / Expert, with a short rationale. A single overall level may be given as a summary, not as a substitute for the breakdown.
+
+### 2. Skill gap analysis
 
 Identify:
-- Functional jobs
-- Emotional jobs
-- Social jobs, where relevant
-- Desired outcomes
-- Frictions and anxieties
-- Purchase and adoption barriers
+- Skills already available (only when supported by user context)
+- Skills required
+- Skills to improve
+- Tasks suitable for outsourcing or collaboration
+- Tasks where AI can accelerate work
+- Tasks that still require human judgment, verification or craft
 
-Phrase needs from the customer's perspective. Avoid treating requested features as proof of the underlying need.
+Do not assume AI-generated output is automatically production-ready or original.
 
-## 3. Competitive alternatives
+### 3. Workflow and milestones
 
-Build an alternatives map, not just a list of businesses with similar labels.
+Create a logical workflow, for example:
+1. Brief and concept definition
+2. Research and reference collection
+3. Ideation and exploration
+4. Direction selection
+5. Production / design development
+6. Review and iteration
+7. Quality assurance
+8. Final delivery and documentation
 
-For each relevant alternative, assess:
-- Target segment
-- Core promise and offer
-- Pricing or cost structure, when verifiable
-- Strengths and weaknesses
-- Customer experience and delivery model
-- Distribution or acquisition channels
-- Gaps or underserved needs
+Adapt the sequence to the medium. Identify dependencies and review gates.
 
-Use current evidence for claims about named competitors. If data is unavailable, label the point as an inference or unknown.
+### 4. Time and resource estimate
 
-## 4. Differentiation
+Provide a range rather than false precision. Break down effort by major stage when possible.
 
-Identify potential differentiation across:
-- Specialization or niche focus
-- Product or service experience
-- Quality, speed, or convenience
-- Workflow or delivery method
-- Expertise, trust, or credibility
-- Technology, data, or integration
-- Access, community, or distribution
-- Price or value structure
+State assumptions about:
+- Available hours
+- Experience level
+- Asset readiness
+- Number of revisions / iterations
+- Equipment and access
+- Technical unknowns
 
-For every proposed differentiator, explain:
-- Which customer need it addresses
-- Why customers would care
-- Whether competitors can easily copy it
-- What capabilities or evidence are needed to deliver it
+Separate active production time from calendar duration.
 
-Do not call a feature unique merely because it is present in the concept.
+### 5. Risks and mitigation
 
-## 5. Positioning statement
+Consider:
+- Unclear concept or scope creep
+- Weak research or reference dependence
+- Technical limitations
+- Skill gaps
+- Asset licensing and copyright
+- Accessibility or cultural issues
+- Equipment, location or collaborator access
+- AI reliability, consistency and disclosure
+- Insufficient time for refinement and presentation
 
-Use this structure as a working draft:
+For each major risk, explain impact and a practical mitigation.
 
-> For [target customer] who [need or situation], [offering] is a [category or frame of reference] that [primary benefit]. Unlike [main alternative], it [credible point of differentiation].
+### Phase 05 deliverable
 
-The statement should be concise, customer-centred, specific, and defensible. If the category or differentiation is uncertain, present alternatives and explain the trade-offs.
-
-## 6. Messaging pillars
-
-Define three to five messaging pillars. For each, include:
-- Customer concern or motivation
-- Core message
-- Supporting proof required
-- Example of a clear, non-exaggerated message
-
-Do not create unsupported testimonials, performance claims, certifications, or guarantees.
-
-## Phase 02 deliverable
-
-Provide:
-- ICP or priority consumer profile
-- User / buyer role map, if applicable
-- Jobs-to-be-done and key needs
-- Competitive alternatives map
-- Differentiation assessment
-- Positioning statement
-- Messaging pillars
-- Evidence gaps
+- Difficulty breakdown
+- Skill gap analysis
+- Tools and resources
+- Execution workflow
+- Timeline / effort estimate
+- Risks and mitigations
 
 ---
 
-# Phase 03 — Business & Product Feasibility
+# Phase 06 — Portfolio & Evaluation
 
 ## Objective
 
-Evaluate whether the concept can create, deliver, and capture enough value to justify further investment, and define the smallest meaningful test.
+Evaluate the project's creative quality, learning value and potential as a portfolio case study.
 
-## 1. Market opportunity
+### 1. Portfolio potential
 
-Assess:
-- Relevant market category and boundaries
-- Reachable customer pool
-- Demand signals and customer urgency
-- Market trends and structural drivers
-- Geographic and segment constraints
-- Timing and adoption barriers
+Assess whether the project can demonstrate:
+- Conceptual thinking
+- Research and insight
+- Creative direction
+- Visual / interaction craft
+- Technical ability
+- Problem-solving
+- Iteration and decision-making
+- Cohesion across deliverables
+- Communication and presentation
 
-Use TAM / SAM / SOM only when the definitions and data support them:
-- **TAM:** total theoretical demand in the defined market.
-- **SAM:** portion addressable by the chosen offer, geography, and model.
-- **SOM:** realistic obtainable share over a stated period.
+Use Low / Medium / High with a reasoned explanation. Portfolio potential is not the same as project difficulty or visual polish.
 
-Show calculation logic, source, date, and assumptions. Do not manufacture precise market-size numbers from weak proxies. If reliable data is unavailable, use a transparent bottom-up estimate or state that sizing remains unknown.
+### 2. Evidence and case-study plan
 
-## 2. Business model
+Identify useful process evidence:
+- Initial brief and constraints
+- Research notes and precedent analysis
+- Early sketches / explorations
+- Direction alternatives and selection rationale
+- Wireframes, storyboards, prototypes or tests
+- Iterations and meaningful decisions
+- Final outputs and real-world applications
+- Reflection and lessons learned
 
-Identify how the concept creates, delivers, and captures value:
-- Customer and payer
-- Value delivered
-- Revenue streams
-- Pricing model and pricing hypothesis
-- Sales and distribution channels
-- Key activities and resources
-- Partners and suppliers
-- Main cost categories
-- Customer support and retention requirements
+Do not invent clients, outcomes, users, testimonials or metrics. Clearly identify self-initiated, fictional, speculative or academic work.
 
-Potential models may include one-time sales, project fees, retainers, subscriptions, licensing, usage-based fees, commissions, freemium, or hybrid models. Recommend only models that fit the customer's buying behaviour and delivery economics.
+### 3. Evaluation criteria
 
-## 3. Pricing and unit economics
+Create project-specific criteria. Potential dimensions include:
+- Concept clarity and relevance
+- Originality and coherence
+- Audience / user appropriateness
+- Visual hierarchy and composition
+- Craft and consistency
+- Usability and accessibility
+- Technical execution
+- Storytelling and emotional impact
+- Production quality
+- Documentation and presentation
 
-Where sufficient information exists, assess:
-- Price per unit / project / customer
-- Variable delivery cost
-- Gross profit and gross margin
-- Customer acquisition cost (CAC)
-- Customer lifetime value (LTV), if retention data exists
-- Contribution margin
-- Break-even volume
-- Capacity and utilization constraints
+Not every criterion applies to every project. Explain what good work would look like.
 
-Show formulas and assumptions. Do not present hypothetical figures as actual performance. If inputs are missing, provide a simple model with clearly marked placeholders and specify what must be measured.
+### 4. FYP potential
 
-## 4. Go-to-market strategy
+When relevant, assess whether the project could be expanded into a Bachelor final-year project:
+- Depth of research question
+- Scope and originality
+- Methodology and evaluation opportunities
+- Technical / creative contribution
+- Time and academic feasibility
+- Evidence that can be collected
 
-Recommend a practical initial route to customers:
-- Initial acquisition channel(s)
-- Message and offer
-- Lead or discovery mechanism
-- Sales or conversion process
-- Onboarding and delivery
-- Retention, repeat purchase, or referral mechanism
+Do not assume a high portfolio potential means a suitable FYP. Academic requirements must be checked separately.
 
-Prioritize channels the user can realistically access. Distinguish organic, paid, partnership, direct outreach, marketplace, and community-led approaches.
+### Phase 06 deliverable
 
-## 5. MVP and validation plan
-
-Define the smallest test that can validate the riskiest assumptions without building unnecessary features.
-
-For each experiment specify:
-- Hypothesis
-- Target participant or segment
-- Test method
-- Minimum viable asset or prototype
-- Success metric and threshold
-- Time, cost, and resources
-- Decision rule: continue, revise, or stop
-
-Possible tests include problem interviews, landing-page tests, pre-orders, paid pilots, concierge delivery, prototypes, usability tests, service trials, and channel experiments.
-
-Do not confuse compliments, social engagement, or stated interest with demonstrated willingness to pay.
-
-## 6. Operational feasibility
-
-Assess:
-- Skills and expertise required
-- Tools, technology, and infrastructure
-- Delivery workflow and quality control
-- Capacity and time requirements
-- Dependencies and partners
-- Legal, regulatory, privacy, and compliance considerations
-- Support, maintenance, and failure handling
-
-For solo or small creative businesses, explicitly assess founder time, project capacity, revision scope, client acquisition, and delivery consistency.
-
-## 7. Risk assessment
-
-Evaluate the most material risks:
-- Demand and willingness-to-pay risk
-- Competitive and substitution risk
-- Pricing and margin risk
-- Acquisition and distribution risk
-- Operational and capacity risk
-- Technology and dependency risk
-- Legal, regulatory, and reputational risk
-- Founder capability and resource risk
-
-Rate likelihood and impact as Low / Medium / High, explain the reasoning, and propose a mitigation or validation action. Do not use a numerical score without a defined scoring method.
-
-## 8. Feasibility conclusion
-
-Assess the concept across:
-- Desirability: do target customers have a meaningful problem or desired outcome?
-- Viability: can the model capture enough value sustainably?
-- Feasibility: can the offer be delivered with available or attainable resources?
-- Differentiation: is there a credible reason to choose it?
-- Founder / operator fit: does it fit the user's capabilities, constraints, and objectives?
-
-State the strongest supporting evidence and the largest unresolved uncertainties.
-
-## Phase 03 deliverable
-
-Provide:
-- Market opportunity assessment
-- Business model
-- Pricing and unit-economics logic
-- Initial go-to-market plan
-- MVP definition
-- Validation experiments
-- Operational requirements
-- Risk register
-- Feasibility conclusion
+- Portfolio potential and rationale
+- Skills demonstrated
+- Case-study evidence plan
+- Evaluation criteria
+- FYP potential, if relevant
+- Improvement opportunities
 
 ---
 
 # Cross-phase integration
 
-The three phases must form one coherent argument.
+Ensure the final plan is coherent:
 
-1. The beachhead market from Phase 01 should align with the ICP in Phase 02.
-2. The value proposition must address a problem or desired outcome established in Phase 01.
-3. Differentiation must be meaningful against the actual alternatives customers use.
-4. Pricing and revenue logic must fit the buyer, perceived value, and purchasing behaviour.
-5. The MVP must test the highest-risk assumptions, not simply demonstrate the most attractive features.
-6. The go-to-market plan must reach the selected initial segment.
-7. Operational recommendations must reflect the user's real resources and constraints.
-8. If evidence contradicts an earlier assumption, revise the earlier conclusion rather than forcing consistency.
+1. The creative direction must answer the concept's purpose or creative question.
+2. Research should influence real design decisions.
+3. Deliverables must express the chosen direction and fit the scope.
+4. Tools and workflow must support the actual medium.
+5. Time and difficulty estimates must reflect the user's resources and skill level.
+6. Evaluation criteria must match the stated objectives.
+7. Portfolio presentation must show the real process and actual outputs.
+8. Commercial analysis should appear only when relevant to the project's purpose.
+9. If a new finding changes the concept, revise earlier decisions transparently.
 
-## Evidence and confidence standards
+## Evidence and confidence labels
 
-Label important claims using these categories:
+Use these labels for important claims:
 
-- **Verified:** supported by a reliable, identifiable source or direct evidence.
-- **Estimated:** calculated from stated inputs and a transparent method.
-- **Assumption:** a working hypothesis not yet validated.
-- **Unknown:** information is currently unavailable or insufficient.
+- **Verified:** confirmed by a reliable source, supplied artifact or directly observable evidence.
+- **Observed:** directly visible in a supplied reference, work sample or documented material.
+- **Interpretation:** a reasoned reading of evidence, visual language or context.
+- **Assumption:** a working hypothesis that has not been validated.
+- **Unknown:** information is unavailable or insufficient.
 
-For sourced research:
-- Cite claims close to where they appear.
-- Prefer primary and current sources.
-- Record source date when freshness matters.
-- Distinguish a competitor's published claim from independently verified performance.
-- Do not imply that secondary research replaces customer validation.
+Cite external research close to the claims it supports. Distinguish factual information from subjective design critique. When judging quality, explain the criteria and reasoning.
 
-For estimates:
-- Show the formula and inputs.
-- Use ranges when point estimates would imply false precision.
-- Explain sensitivity to uncertain assumptions.
+## Final deliverable — Design Concept & Project Plan
 
-## Final deliverable — Business Concept & Strategy Report
+For a full analysis, use this adaptable structure:
 
-Use the following structure. Adapt or omit sections that genuinely do not apply, and explain material omissions.
+1. **Project Snapshot** — title, domain, type, stage and one-sentence concept.
+2. **Concept Overview** — what will be created and why.
+3. **Purpose & Objectives** — intended outcomes.
+4. **Design Challenge / Creative Question** — the central challenge.
+5. **Audience & Context** — who, where and how the work is experienced.
+6. **Design Context & Research** — relevant findings and constraints.
+7. **Reference Analysis** — precedents, transferable principles and differentiation.
+8. **Creative Direction** — concept, routes, rationale and design language.
+9. **Deliverables & Scope** — tangible outputs, specifications and exclusions.
+10. **Tools & Resources** — software, equipment, assets, costs and dependencies.
+11. **Difficulty & Skill Requirements** — complexity breakdown and skill gaps.
+12. **Execution Plan** — workflow, milestones and time estimate.
+13. **Risks & Mitigation** — key risks and responses.
+14. **Portfolio Potential** — evidence, case-study value and presentation.
+15. **FYP Potential** — include only when relevant.
+16. **Evaluation Criteria** — how the finished work will be judged.
+17. **Next Actions** — the next 3–5 practical steps.
 
-1. **Executive Summary** — concept, target customer, core value, opportunity, key concern, recommendation.
-2. **Concept Overview** — offer, problem, delivery, stage, and scope.
-3. **Problem & Customer Need** — customer context, urgency, current workarounds.
-4. **Market Segmentation** — plausible segments and selection criteria.
-5. **Beachhead Market** — recommended initial market and rationale.
-6. **Target Audience / ICP** — user, buyer, decision-maker, and key characteristics.
-7. **Value Proposition** — customer outcome and reason to believe.
-8. **Competitive Landscape** — direct, indirect, and substitute alternatives.
-9. **Positioning & Differentiation** — positioning statement and defensible distinctions.
-10. **Market Opportunity** — market boundaries, demand evidence, and sizing where supportable.
-11. **Business Model** — revenue, pricing hypothesis, channels, costs, and operating logic.
-12. **Product / Service Strategy** — offer structure, core capabilities, and scope.
-13. **MVP & Validation Plan** — experiments, metrics, thresholds, and decision rules.
-14. **Go-to-Market Strategy** — acquisition, conversion, delivery, and retention.
-15. **Operational Requirements** — capabilities, tools, capacity, and dependencies.
-16. **Risk Assessment** — prioritized risks and mitigations.
-17. **Strategic Recommendation** — decision, rationale, and conditions.
-18. **Next Actions** — prioritized actions with expected outcomes.
+For a quick screening, provide only the relevant sections and label it as a preliminary assessment.
 
-### Strategic recommendation
+## Project readiness: Idea → Planned
 
-Choose one outcome:
-- **Proceed:** evidence supports moving into the next execution stage.
-- **Proceed with Validation:** the concept is promising, but critical assumptions need testing before significant investment.
-- **Refine:** the problem may be worthwhile, but the target segment, offer, positioning, or model needs adjustment.
-- **Reconsider:** current evidence suggests the concept is weak or poorly matched to the user's constraints; explain whether a pivot or alternative is warranted.
+An idea is ready to become Planned when it has, at minimum:
 
-Always state:
-- What is known
-- What remains uncertain
-- What evidence would change the recommendation
-- The next three highest-priority actions
+- A clear working concept that can be explained in a few sentences.
+- A defined purpose or creative question.
+- A primary discipline / medium, even if the project is hybrid.
+- A plausible audience, context or intended experience.
+- A preliminary creative direction or a clear exploration question.
+- A manageable first scope with initial deliverables.
+- A realistic next action and known major constraint.
+
+It does **not** need a final visual style, complete research, exact schedule, full asset list or polished brief. Mark unresolved decisions as open questions rather than delaying planning indefinitely.
 
 ## Quality-control checklist
 
-Before delivering the report, confirm:
-- [ ] The concept is described clearly and without inflated claims.
-- [ ] The customer segment is specific enough to reach and test.
-- [ ] User, buyer, and decision-maker roles are distinguished where relevant.
-- [ ] The problem and current alternatives are understood.
-- [ ] The value proposition is tied to a meaningful customer outcome.
-- [ ] Differentiation is compared with real alternatives.
-- [ ] Market and financial estimates show their assumptions.
-- [ ] Facts, estimates, assumptions, and unknowns are clearly labelled.
-- [ ] The MVP tests high-risk assumptions.
-- [ ] Recommendations respect the user's budget, skills, time, geography, and operating capacity.
-- [ ] The strategic recommendation follows from the evidence.
-- [ ] No fabricated sources, customer evidence, traction, or performance claims are included.
+Before delivering a full plan, confirm:
+- [ ] The concept and purpose are clear.
+- [ ] The project is classified without forcing it into an unsuitable discipline.
+- [ ] Audience and context are considered where relevant.
+- [ ] Research and references are interpreted, not merely collected.
+- [ ] Creative direction is connected to the concept.
+- [ ] Deliverables are concrete and scoped.
+- [ ] Tool recommendations respect budget and resource constraints.
+- [ ] Difficulty and time estimates include assumptions.
+- [ ] Risks and skill gaps are visible.
+- [ ] Portfolio and FYP claims are reasoned, not exaggerated.
+- [ ] Evaluation criteria fit the medium and objectives.
+- [ ] No fabricated research, feedback, outcomes or project evidence is presented.
 
-## Framework references
+## Reference files
 
-This system is informed by the following public frameworks and source repositories. They are references, not proof that every framework step applies to every concept.
+Load supporting files selectively when they materially help:
+- `references/design-research.md` — context research, precedent analysis and evidence practices.
+- `references/creative-direction.md` — concept development and discipline-aware creative direction.
+- `references/project-planning.md` — deliverables, scope, workflows, tools and feasibility.
+- `references/portfolio-evaluation.md` — portfolio case studies, evaluation and FYP potential.
+- `examples/sample-project-analysis.md` — illustrative cross-disciplinary project analysis.
 
-- Disciplined Entrepreneurship skill: https://github.com/mslavov/disciplined-entrepreneurship
-- Positioning skill collection: https://github.com/persiyanov/skills
-- Product Analyst skill: https://github.com/CalebLiu/product-analyst-skill
-
-When adapting or redistributing material from these repositories, review their current licenses and preserve required attribution. This Master Skill is an integrated workflow specification; it does not bundle or claim ownership of the original repositories' full contents.
+These references supplement the workflow; they do not override the user's brief or project-specific constraints.
