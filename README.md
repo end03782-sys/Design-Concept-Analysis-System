@@ -1,42 +1,60 @@
-# Business Concept Analysis System
+# Design Concept Analysis System
 
-An evidence-aware framework for turning an early business idea into a structured **Business Concept & Strategy Report**.
+A cross-disciplinary design and creative project analysis skill for Claude.ai.
 
-## What it does
+## Purpose
 
-The system combines three analysis phases:
+Turn an early creative idea into a clear, research-informed and executable project plan. The system supports visual design, digital design, branding, photography, video, motion, AI creative technology and hybrid projects.
 
-1. **Business Foundation** — customer problem, segmentation, beachhead market, end-user / buyer profile, alternatives, and value proposition.
-2. **Target Audience & Positioning** — ICP, jobs-to-be-done, competitive alternatives, differentiation, positioning statement, and messaging pillars.
-3. **Business & Product Feasibility** — market opportunity, business model, pricing logic, unit economics, go-to-market, MVP validation, operations, and risk.
+It focuses on design purpose, context research, creative direction, deliverables, execution feasibility and portfolio evaluation—not professional business consulting.
 
-## Main file
+## Core workflow
 
-- [SKILL.md](./SKILL.md) — complete master skill instructions.
+1. Concept Foundation
+2. Design Context & Research
+3. Creative Direction
+4. Scope & Deliverables
+5. Feasibility & Execution
+6. Portfolio & Evaluation
 
-## Intended use
+## Main files
 
-Use it to assess startups, creative services, freelance offers, digital products, software products, and other business concepts. The framework adapts to the concept's stage and does not assume every idea is a venture-backed startup.
+- [SKILL.md](./SKILL.md) — canonical skill instructions.
+- [references/](./references/) — supporting design methods.
+- [examples/](./examples/) — illustrative project analyses.
+- [USAGE.md](./USAGE.md) — reusable prompts for Claude.ai.
+- [claude-skill/design-concept-analysis/](./claude-skill/design-concept-analysis/) — Claude.ai upload package source.
 
-## Analysis principles
+## Supported domains
 
-- Customer and problem before solution polish.
-- Specific initial market before broad expansion.
-- Evidence separated from estimates, assumptions, and unknowns.
-- No fabricated market data, customer interviews, competitor claims, or financial results.
-- Recommendations linked to validation experiments and the user's actual constraints.
+- Visual Design
+- Digital Design
+- Photography
+- Video & Motion
+- AI & Creative Technology
+- Hybrid creative projects
 
-## Recommendation outcomes
+## Principles
 
-- **Proceed**
-- **Proceed with Validation**
-- **Refine**
-- **Reconsider**
+- Purpose before decoration.
+- Research informs decisions; it does not replace creative judgment.
+- Creative directions should be distinct and reasoned.
+- Scope, tools and time must match available resources.
+- Evidence and assumptions are clearly distinguished.
+- Portfolio claims must reflect actual work.
+- Commercial analysis is conditional, not the default.
 
-## Framework inspirations
+## Claude.ai installation
 
-- [Disciplined Entrepreneurship](https://github.com/mslavov/disciplined-entrepreneurship)
-- [Positioning](https://github.com/persiyanov/skills)
-- [Product Analyst](https://github.com/CalebLiu/product-analyst-skill)
+1. Download the repository ZIP.
+2. Extract it.
+3. Open `claude-skill/design-concept-analysis/`.
+4. Zip the `design-concept-analysis` folder itself, so that it is the top-level folder inside the ZIP.
+5. In Claude.ai, open Customize > Skills (or Plugins > Add > Upload a skill, depending on the current interface).
+6. Upload the ZIP and enable the skill.
 
-Review the source repositories' current licenses before reusing or redistributing their original materials. This repository documents an integrated workflow and does not bundle the source skills.
+Ensure Code execution and file creation is enabled in Claude settings.
+
+## Maintenance
+
+The root `SKILL.md` is the canonical source. The folder under `claude-skill/` is the Claude.ai distribution copy. Keep both synchronized when the workflow or references change.
