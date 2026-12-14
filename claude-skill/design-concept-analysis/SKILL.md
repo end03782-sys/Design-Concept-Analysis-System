@@ -1,6 +1,6 @@
 ---
 name: design-concept-analysis
-description: Analyze and plan creative projects across visual design, digital design, branding, photography, video, motion, and AI creative technology. Use for design ideas, creative direction, project scope, execution plans, and portfolio evaluation.
+description: Analyze creative projects across visual and digital design, branding, photography, video, motion, and AI. Use for concept development, creative direction, project planning, and portfolio review.
 ---
 
 # Design Concept Analysis System
